@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Author Profiles",
+  "version": "0.3.0",
+  "description": "Show and generate Chinese corresponding-author profiles in the Zotero item pane using OpenAlex, Semantic Scholar, and the configured AIdea/GMN API.",
+  "homepage_url": "https://github.com/siyuanj/zotero-author-profiles",
+  "author": "siyuanj",
+  "icons": {
+    "48": "content/icons/author-profile.svg",
+    "96": "content/icons/author-profile.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "zotero-author-profiles@siyuanj",
+      "update_url": "https://raw.githubusercontent.com/siyuanj/zotero-author-profiles/main/update.json",
+      "strict_min_version": "6.999",
+      "strict_max_version": "9.*"
+    }
+  }
+}

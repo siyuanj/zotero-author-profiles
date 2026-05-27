@@ -1,0 +1,24 @@
+# Build outputs and packaged add-ons
+/build/
+/*.xpi
+
+# Local Zotero/profile artifacts
+/backups/
+/.zotero-omni-css/
+/zotero-debug-authorprofiles*.log
+*.sqlite
+*.sqlite-*
+prefs.js
+extensions.json
+addonStartup.json.lz4
+
+# Python helper cache and bytecode
+__pycache__/
+*.py[cod]
+/tools/scholarly-helper/scholarly-cache.json
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
