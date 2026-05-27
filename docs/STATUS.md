@@ -47,5 +47,5 @@ Passed:
 
 Still needed:
 
-- Install the rebuilt XPI through Zotero's Add-ons UI.
-- Select a Zotero item and confirm the `通讯作者介绍` info row displays cached or generated output.
+- In the user's main Zotero profile, install the release XPI through the Add-ons UI and select a real item to confirm the `通讯作者介绍` info row displays cached or generated output.
+- Future releases should bump `manifest.json`, rebuild, update `update.json`, tag, and upload the versioned XPI.
